@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name" translatable="false">Кря-мажор</string>
+    <string name="trainers">Тренажеры</string>
+    <color name="klava_yellow">#FFC400</color>
+    <color name="window_yellow">#F4EED9</color>
+    <style name="Theme.KryaMajor" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/window_yellow</item>
+        <item name="android:statusBarColor">@color/window_yellow</item>
+        <item name="android:navigationBarColor">@color/window_yellow</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#C452AF</item>
+    </style>
+</resources>

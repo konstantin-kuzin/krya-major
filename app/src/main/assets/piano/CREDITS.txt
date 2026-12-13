@@ -1,0 +1,11 @@
+Salamander Grand Piano v3 — Alexander Holm
+https://archive.org/details/SalamanderGrandPianoV3
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+
+FLAC edition by kinwie, sfzinstruments
+https://github.com/sfzinstruments/SalamanderGrandPiano/tree/3382bf9496bba2486f5ab0de55a264d1dfc38404
+Adapted for Кря-мажор: selected 9 pitches and 3 velocity layers,
+high-pass filtered, onset-aligned and level-matched. Full decays
+retained with a gradual 4 dB boost and a 20 ms final fade.
+Converted to 24 kHz stereo 16-bit PCM. Playback transposes adjacent notes.
